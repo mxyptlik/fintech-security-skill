@@ -14,29 +14,58 @@ Based on the [Fintech Security Playbook](https://github.com/Commando-X/Fintech-S
 
 ## Two-minute quick start
 
-**1. Install.** Clone this repo and copy the skill folder to where your agent looks for skills.
+**1. Install** for your coding agent.
+
+**Claude Code** (plugin):
+
+```
+/plugin marketplace add mxyptlik/fintech-security-skill
+/plugin install fintech-security@fintech-security-skill
+```
+
+From a terminal, the same commands are `claude plugin marketplace add ...` and `claude plugin install ...`. As a plugin, the command is `/fintech-security:fintech-security`.
+
+**Codex** (plugin):
+
+```sh
+codex plugin marketplace add mxyptlik/fintech-security-skill
+codex plugin add fintech-security@fintech-security-skill
+```
+
+**OpenCode, Google Antigravity and Grok Build** read skill folders. Copy the skill into the folder your agent reads:
 
 ```sh
 git clone https://github.com/mxyptlik/fintech-security-skill
-cd fintech-security-skill
-mkdir -p ~/.claude/skills ~/.codex/skills
-cp -r skills/fintech-security ~/.claude/skills/     # Claude Code
-cp -r skills/fintech-security ~/.codex/skills/      # Codex
+mkdir -p ~/.agents/skills
+cp -r fintech-security-skill/skills/fintech-security ~/.agents/skills/
 ```
 
+| Agent | Folder it reads (user-wide) | Per project |
+| --- | --- | --- |
+| OpenCode | `~/.config/opencode/skills/` or `~/.agents/skills/` | `.opencode/skills/` |
+| Antigravity IDE | `~/.gemini/config/skills/` | `.agents/skills/` |
+| Antigravity CLI | `~/.gemini/config/skills/` or `~/.agents/skills/` | `.agents/skills/` |
+| Grok Build | `~/.grok/skills/` or `~/.agents/skills/` | `.grok/skills/` or `.agents/skills/` |
+
+Antigravity's CLI can also install the repo as a plugin: `agy plugin install https://github.com/mxyptlik/fintech-security-skill`.
+
 <details>
-<summary>Windows PowerShell, and per-project installs</summary>
+<summary>Windows PowerShell, and manual installs for Claude Code and Codex</summary>
 
 ```powershell
 git clone https://github.com/mxyptlik/fintech-security-skill
-cd fintech-security-skill
-New-Item -ItemType Directory -Force "$HOME\.claude\skills", "$HOME\.codex\skills" | Out-Null
-Copy-Item -Recurse skills\fintech-security "$HOME\.claude\skills\"
-Copy-Item -Recurse skills\fintech-security "$HOME\.codex\skills\"
+New-Item -ItemType Directory -Force "$HOME\.agents\skills" | Out-Null
+Copy-Item -Recurse fintech-security-skill\skills\fintech-security "$HOME\.agents\skills\"
 ```
 
-For one project only, copy the folder to `<project>/.claude/skills/` (Claude Code) or `<project>/.agents/skills/` (Codex).
+Without the plugin system, copy the same folder to `~/.claude/skills/` (Claude Code) or `~/.codex/skills/` (Codex). For one project only, use `<project>/.claude/skills/` or `<project>/.agents/skills/`.
 </details>
+
+| Agent | How we tested it |
+| --- | --- |
+| Claude Code | Plugin validated, installed and used in a live session |
+| Codex | Plugin installed and used in a live session |
+| OpenCode, Antigravity, Grok Build | Folders taken from each agent's official docs. Not yet run in these agents. Reports welcome |
 
 **2. Start a new session**, so the agent picks up the skill.
 

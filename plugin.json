@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "fintech-security",
+  "version": "1.1.0",
+  "description": "Fintech money-safety coach built on the open Fintech Security Playbook. Review existing code or designs against 35 controls, plan a new product with acceptance tests, or study with lessons, drills and hands-on exercises.",
+  "author": {
+    "name": "mxyptlik",
+    "url": "https://github.com/mxyptlik"
+  },
+  "homepage": "https://github.com/mxyptlik/fintech-security-skill",
+  "repository": "https://github.com/mxyptlik/fintech-security-skill",
+  "license": "MIT",
+  "keywords": [
+    "fintech",
+    "payments",
+    "security",
+    "ledger",
+    "wallets",
+    "webhooks",
+    "kyc",
+    "code-review",
+    "education"
+  ]
+}

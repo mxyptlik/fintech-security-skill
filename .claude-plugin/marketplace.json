@@ -1,0 +1,28 @@
+{
+  "name": "fintech-security-skill",
+  "description": "The fintech-security skill for Claude Code.",
+  "owner": {
+    "name": "mxyptlik",
+    "url": "https://github.com/mxyptlik"
+  },
+  "plugins": [
+    {
+      "name": "fintech-security",
+      "source": "./",
+      "description": "Fintech money-safety coach built on the open Fintech Security Playbook. Review existing code or designs against 35 controls, plan a new product with acceptance tests, or study with lessons, drills and hands-on exercises.",
+      "version": "1.1.0",
+      "category": "security",
+      "tags": [
+        "fintech",
+        "payments",
+        "security",
+        "ledger",
+        "wallets",
+        "webhooks",
+        "kyc",
+        "code-review",
+        "education"
+      ]
+    }
+  ]
+}

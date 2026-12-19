@@ -1,0 +1,19 @@
+{
+  "name": "fintech-security-skill",
+  "interface": {
+    "displayName": "Fintech Security"
+  },
+  "plugins": [
+    {
+      "name": "fintech-security",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      },
+      "category": "Security"
+    }
+  ]
+}
