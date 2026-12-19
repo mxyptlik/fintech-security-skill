@@ -20,6 +20,8 @@ $fintech-security study        (Codex)
 
 You don't have to follow the levels in order. If you're building something, the tutor reorders lessons so the controls that matter for your product come first.
 
+For worked scenarios across all three modes, see [USE-CASES.md](USE-CASES.md).
+
 ## Pick your seat
 
 | You are… | Start with | Then |

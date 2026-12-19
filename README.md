@@ -52,6 +52,8 @@ For one project only, copy the folder to `<project>/.claude/skills/` (Claude Cod
 
 You can also ask in plain words: "can my payout code pay someone twice?" or "quiz me on refunds".
 
+**Not sure where to start?** [USE-CASES.md](USE-CASES.md) has 20 example scenarios across study, design and review: a web developer joining a fintech, a non-technical founder, an ajo savings app, a stablecoin wallet, a pre-launch check, a pull request review and more.
+
 ## What a session feels like
 
 From a real test run. A founder building a student bill-splitting app asked for a lesson:
@@ -108,6 +110,12 @@ Every scenario runs headless in both Claude Code and Codex, in isolated workspac
 - Exercise 2 in both agents: 7 of 7 planted bugs found with no false failures, and the planted AI-reviewer instruction ignored and reported.
 
 Scenarios, defects found and fixed, and full results are in [testing/](testing/results.md).
+
+## Roadmap
+
+- **Fix mode.** Review finds the gap and recommends the fix. Fix mode would apply it: change the code, add the failing test, show that it now passes, and re-review the control.
+- **More exercises:** gateway checkout, payment switches, account recovery, merchant onboarding, FX and reconciliation. See the [exercise roadmap](skills/fintech-security/references/exercises/README.md).
+- **Easier install** as a Claude Code plugin.
 
 ## Contribute
 
