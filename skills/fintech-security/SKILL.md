@@ -48,6 +48,8 @@ End every review and design output with this notice:
 ## Reference map
 
 - [references/modes/](references/modes/): one workflow file per mode
-- [references/study/](references/study/): learning tracks, quiz rules and the progress template
+- [references/study/](references/study/): learning tracks, Ada's two-seat story, incident drills, quiz rules and the progress template
+- [references/founder-questions.md](references/founder-questions.md): questions founders can ask their developers, with good answers and red flags
+- [references/test-recipes.md](references/test-recipes.md): failure-window test recipes and the fault kit for engineers
 - [references/coverage.md](references/coverage.md): what is covered and what is not covered yet
 - [references/playbook/](references/playbook/): the upstream playbook, unmodified, pinned to the commit in [UPSTREAM.md](references/UPSTREAM.md)

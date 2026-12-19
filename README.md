@@ -8,9 +8,14 @@ An AI skill for Claude Code and Codex that helps people building fintech product
 | --- | --- | --- |
 | **review** | Teams with an existing codebase or design | Each applicable control marked satisfied, partially satisfied, not satisfied or not verified, with file-and-symbol evidence and the next test to run |
 | **design** | Founders and teams with an idea | Money flows, the promises each feature must keep, acceptance tests and open decisions, before code is written |
-| **study** | Founders, engineers, students | Guided lessons, scenario quizzes and hands-on exercises on how payments fail, with progress tracking |
+| **study** | Founders, engineers, students, teams | Guided lessons, quizzes, a two-seat story for a founder and an engineer together, on-call incident drills and hands-on exercises, with progress tracking |
 
-The playbook supplies 25 draft controls covering wallets, transfers, ledgers, login and recovery, permissions, KYC, merchants, webhooks, currency conversion, deposits, refunds and disputes, gateway checkout and payment routing. This project adds the review, design and study workflows, the founder and engineer learning tracks and the quiz system.
+The playbook supplies 25 draft controls covering wallets, transfers, ledgers, login and recovery, permissions, KYC, merchants, webhooks, currency conversion, deposits, refunds and disputes, gateway checkout and payment routing. This project adds the review, design and study workflows, the founder and engineer learning tracks, the quiz system, and:
+
+- **Ada's year:** one continuing story played from two seats. The founder decides what the customer sees; the engineer writes the test that proves it.
+- **Incident drills:** you're on call, money has gone wrong, and clues appear only when you ask the right question.
+- **Questions for founders:** what to ask your developers, what a good answer sounds like, and the red flags.
+- **Failure-window test recipes:** the retries, restarts, timeouts and races where money bugs hide, with a small fault kit to build first.
 
 > **Important.** This is an educational aid. It is not a security audit, penetration test, compliance assessment or legal advice. The underlying controls are drafts awaiting peer review, and several areas are [not covered yet](skills/fintech-security/references/coverage.md#not-covered-yet). Have qualified people review material financial decisions.
 
@@ -52,6 +57,12 @@ Open Claude Code or Codex in any folder and type:
 The agent reviews the playbook's deliberately flawed payout service against AZ-001, KYC-001, TRF-001 and WH-001, runs it locally with synthetic data and reports evidence for each status. It reads the playbook's worked answer only after its own report is complete.
 
 To practice the same exercise yourself instead, ask for `study`, then "the find-the-flaws exercise". You submit your review first and the agent grades it.
+
+Other things to try in `study`:
+
+- "We're a founder and an engineer. Play chapter 1 of Ada's year with us."
+- "Run an incident drill. I'm on call."
+- "I'm a founder. Give me developer answers to judge."
 
 ## Use
 

@@ -84,14 +84,15 @@ Then one row per applicable or unknown control:
 
 - Order the rows by business consequence, not by control ID.
 - Describe impact as money or customer harm, for example "a retry after a restart can pay the supplier twice".
-- A recommendation is a concrete next test, evidence request or proposed change. It is never "improve security".
+- A recommendation is a concrete next test, evidence request or proposed change. It is never "improve security". Take next tests from the [test recipes](../test-recipes.md) and adapt them to the system.
 - Verification lists the commands actually run and their results, plus limitations.
 
 Close with:
 
 1. **Outside playbook coverage**: features present but not covered.
-2. **Questions for owners**: things only another team or provider can answer.
-3. The [standard notice](../../SKILL.md#standard-notice).
+2. **Questions for owners**: things only another team or provider can answer. For a founder, phrase the top gaps as questions to ask the developers, from [founder questions](../founder-questions.md).
+3. **Playbook feedback** (only if there is any): a control that was ambiguous, contradicted the system's legitimate design, or missed a failure you found. Offer to draft an issue for the [playbook](https://github.com/Commando-X/Fintech-Security-Playbook/issues). Use synthetic details only, and never include the user's code or data without their approval.
+4. The [standard notice](../../SKILL.md#standard-notice).
 
 Offer to save the report as a Markdown file in the user's project. Write it only if they agree.
 

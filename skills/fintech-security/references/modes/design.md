@@ -44,10 +44,12 @@ Translate each MUST into a plain-language promise. For example, TRF-001 becomes 
 For each applicable control, turn its Acceptance checks into tests written for this product. Use the product's own names, amounts and roles, with synthetic data. Group them:
 
 - **Must pass before launch:** essential controls on features that move money.
-- **Failure drills:** lost provider reply, duplicate webhook, worker restart, revoked permission mid-flow.
+- **Failure drills:** lost provider reply, duplicate webhook, worker restart, revoked permission mid-flow. Take them from the [test recipes](../test-recipes.md), and suggest building the fault kit's doubles early.
 - **Evidence to keep:** what the team should be able to show a reviewer later.
 
 ## 5. List open decisions
+
+Also give the founder the questions from [founder questions](../founder-questions.md) that match the product's features, so they can check the team's answers as it builds.
 
 Collect what the playbook leaves to the team, for example:
 

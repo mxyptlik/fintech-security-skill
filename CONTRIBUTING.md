@@ -6,7 +6,8 @@ Thanks for helping people build safer fintech products. Use fictional names, amo
 
 | Contribution | Where |
 | --- | --- |
-| Study scenarios, quiz questions, common mistakes | `skills/fintech-security/references/study/` |
+| Study scenarios, story chapters, incident drills, quiz questions, common mistakes | `skills/fintech-security/references/study/` |
+| Founder questions and failure-window test recipes | `skills/fintech-security/references/founder-questions.md`, `test-recipes.md` |
 | Improvements to the review, design or study workflows | `skills/fintech-security/references/modes/` |
 | Coverage for a "not covered yet" area | Open an issue first. See below |
 | A test report from using the skill | Open an issue with the mode, agent and version, what worked and what didn't |

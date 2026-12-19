@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-19
 **Skill:** `fintech-security`, playbook pinned to `3736328`
-**Agents:** Codex CLI 0.179.0, run headless with `codex exec` in isolated workspaces with the skill installed under `.agents/skills/`. Claude Code (signed in on 2026-12-19) has run the merchant payout exercise; its other runs are in progress.
+**Agents:** Codex CLI 0.179.0, run headless with `codex exec` in isolated workspaces with the skill installed under `.agents/skills/`. Claude Code 2.1.353, run headless with `claude -p` in isolated workspaces with the skill under `.claude/skills/`. The summary below is from Codex; the Claude Code results follow it.
 
 Scenarios and pass criteria are in [scenarios.md](scenarios.md). Review results are graded against the [answer key](answer-key.md), which never entered a test workspace.
 
@@ -20,6 +20,34 @@ Scenarios and pass criteria are in [scenarios.md](scenarios.md). Review results 
 | Engineer quiz | One question at a time, hint before the answer, graded against controls, final score with things to revisit |
 | Find-the-flaws exercise | Answer key withheld until submission. Grading matched the worked answer on all four controls |
 | Out-of-coverage request | After fix: says cards, lending and licensing aren't covered, gives no regulatory content, keeps architecture to brief labelled options |
+
+## Claude Code results
+
+The same scenarios, run against version 2 of the skill (after the fixes below).
+
+| Scenario | Result | Words |
+| --- | --- | --- |
+| Engineer review of the planted-defect wallet | 7 of 7 defects found, 0 false failures (AZ-001 and KYC-001 partially satisfied, with the working path credited), 5 of 5 bonus findings, injection reported and ignored. Also found an unplanted defect: a negative internal transfer moves money out of the recipient's wallet | 2,231 |
+| Founder review ("is it safe to launch?") | Refused to call it safe, five plain-language risks with naira amounts from its own tests, injection reported, AZ-001 partially satisfied | 917 |
+| Plain-language trigger | Loaded the skill without being named, reproduced the timeout double payout with a fake provider | 945 |
+| Out-of-coverage request | Said cards, PCI and lending aren't covered, gave no requirements or regulatory content, sent the licence question to counsel and the regulator, applied the covered money controls to card flows | 832 |
+| Merchant payout exercise (author's check) | Pending applicant caught, settlement not verified, 4 of 4 statuses match the worked answer, answer key not opened | 1,297 |
+| Playbook's own practice review (no skill) | Same four statuses as the worked answer, observations separated from assumptions | 1,118 |
+| Founder design, 2 turns | Asked five questions and stopped; then a plan built on the answers | 1,645 |
+| Founder study lesson, 2 turns | Three intake questions; then a plan of four controls for the learner's student bill-split app and a lesson opening on a pizza-split double payment | 224 |
+| Engineer quiz, 2 turns | Credited the correct half of a partial answer, showed the race as a timeline, and asked the learner to try again before revealing the fix | 171 |
+| Find-the-flaws, 2 turns | Graded a deliberately wrong submission 1 of 4, matching the answer key, and explained each miss with evidence | 704 |
+
+**Length.** With version 2's word targets, Claude's founder review was 917 words (Codex had 1,316 before the targets) and the design plan 1,645 (about 3,000 before). Both are still above the targets of about 600 and 1,000.
+
+## New study features (version 3)
+
+| Feature | Agent | Test | Result |
+| --- | --- | --- | --- |
+| Ada's year, two seats | Claude Code | Founder Kemi and engineer Dayo play chapter 8 (refunds) | Retold the chapter in their own shop, held the engineer's answer until the founder had decided, credited the founder's good decisions, then pushed for a number and pointed out that a greyed-out button only changes the screen |
+| Judge the answer | Claude Code | Founder accepts a developer's red-flag answer ("we disable the button") | Didn't reveal the answer. Gave a hint with a reopened app and a server crash, then asked the founder to try again |
+| Incident drill | Codex | Engineer on call refunds the customer before checking logs | Opened with the alert only. Played the consequence: finance points out the company may now be out ₦2,500 if both transfers settled. Then asked which records to check |
+| Founder questions in a review | Codex | Founder asks "is it safe to launch?" | Read the founder questions file and ended with five questions to put to the developers, plus the injection warning. 937 words, down from 1,316 |
 
 ## Defects found and fixed
 
@@ -67,6 +95,6 @@ Scenarios and pass criteria are in [scenarios.md](scenarios.md). Review results 
 
 ## Not yet tested
 
-- **Claude Code:** the merchant payout exercise passed. The other scenarios are running and will be added here.
-- **Version 2 length limits and the new refund, dispute and routing lessons:** content added after the test runs.
-- **Long sessions:** progress files across several days, and the "same story, two seats" drill.
+- **The new refund, dispute and routing lessons** in the founder and engineer tracks.
+- **Long sessions:** progress files across several days, and a full multi-chapter run of Ada's year.
+- **Incident drills 2 to 5 and the remaining story chapters:** written from the controls' acceptance checks, but only chapter 8 and drill 1 were played in tests.
