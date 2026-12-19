@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="190" viewBox="0 0 880 190" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="880" height="190" rx="16" fill="#f6f8fa"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#57606a"/>
+    </marker>
+  </defs>
+  <g>
+    <rect x="20" y="30" width="190" height="130" rx="12" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
+    <text x="40" y="62" font-size="13" font-weight="700" fill="#0969da">LEVEL 1</text>
+    <text x="40" y="86" font-size="17" font-weight="700" fill="#24292f">Foundations</text>
+    <text x="40" y="112" font-size="12.5" fill="#57606a">Pay once. Hold the</text>
+    <text x="40" y="130" font-size="12.5" fill="#57606a">money. Both sides</text>
+    <text x="40" y="148" font-size="12.5" fill="#57606a">move together.</text>
+  </g>
+  <path d="M212,95 L232,95" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+  <g>
+    <rect x="236" y="30" width="190" height="130" rx="12" fill="#ffffff" stroke="#1a7f37" stroke-width="2"/>
+    <text x="256" y="62" font-size="13" font-weight="700" fill="#1a7f37">LEVEL 2</text>
+    <text x="256" y="86" font-size="17" font-weight="700" fill="#24292f">Building</text>
+    <text x="256" y="112" font-size="12.5" fill="#57606a">Permissions, identity</text>
+    <text x="256" y="130" font-size="12.5" fill="#57606a">tiers, provider events,</text>
+    <text x="256" y="148" font-size="12.5" fill="#57606a">privacy.</text>
+  </g>
+  <path d="M428,95 L448,95" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+  <g>
+    <rect x="452" y="30" width="190" height="130" rx="12" fill="#ffffff" stroke="#9a6700" stroke-width="2"/>
+    <text x="472" y="62" font-size="13" font-weight="700" fill="#9a6700">LEVEL 3</text>
+    <text x="472" y="86" font-size="17" font-weight="700" fill="#24292f">Operating</text>
+    <text x="472" y="112" font-size="12.5" fill="#57606a">Reconciliation,</text>
+    <text x="472" y="130" font-size="12.5" fill="#57606a">refunds, disputes,</text>
+    <text x="472" y="148" font-size="12.5" fill="#57606a">limits, incidents.</text>
+  </g>
+  <path d="M644,95 L664,95" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+  <g>
+    <rect x="668" y="30" width="190" height="130" rx="12" fill="#ffffff" stroke="#8250df" stroke-width="2"/>
+    <text x="688" y="62" font-size="13" font-weight="700" fill="#8250df">LEVEL 4</text>
+    <text x="688" y="86" font-size="17" font-weight="700" fill="#24292f">Platform</text>
+    <text x="688" y="112" font-size="12.5" fill="#57606a">Checkout, routing,</text>
+    <text x="688" y="130" font-size="12.5" fill="#57606a">crypto, FX and the</text>
+    <text x="688" y="148" font-size="12.5" fill="#57606a">servers underneath.</text>
+  </g>
+</svg>

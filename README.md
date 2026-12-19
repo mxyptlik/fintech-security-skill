@@ -4,12 +4,7 @@
 
 Based on the [Fintech Security Playbook](https://github.com/Commando-X/Fintech-Security-Playbook) by the [Commando-X](https://github.com/Commando-X), at revision [`08bf94b`](https://github.com/Commando-X/Fintech-Security-Playbook/tree/08bf94b77fc843542e41d82f5526269684a53300): 35 draft controls across 13 modules. Works in **Claude Code** and **Codex**.
 
-```mermaid
-flowchart LR
-    P["Fintech Security Playbook<br/>35 controls · MUST requirements<br/>acceptance checks"] --> R["review<br/>Check code or a design.<br/>Status + evidence per control"]
-    P --> D["design<br/>Idea → money flows,<br/>acceptance tests, open decisions"]
-    P --> S["study<br/>Lessons, quizzes, a two-seat story,<br/>incident drills, 7 exercises"]
-```
+![The playbook's controls feed three modes: review, design and study](docs/modes.svg)
 
 | Mode | For | What you get |
 | --- | --- | --- |

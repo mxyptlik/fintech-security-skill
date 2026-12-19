@@ -9,12 +9,7 @@ $fintech-security study        (Codex)
 
 ## The learning path
 
-```mermaid
-flowchart LR
-    A["1 · Foundations<br/>Pay once, hold the money,<br/>both sides together"] --> B["2 · Building<br/>Permissions, identity tiers,<br/>provider events, refunds"]
-    B --> C["3 · Operating<br/>Reconciliation, disputes,<br/>limits, incidents"]
-    C --> D["4 · Platform<br/>Gateways, switches, crypto,<br/>infrastructure"]
-```
+![Learning path: foundations, building, operating, platform](docs/learning-path.svg)
 
 | Level | You'll be able to… | Lessons (founder · engineer) | Practice |
 | --- | --- | --- | --- |
