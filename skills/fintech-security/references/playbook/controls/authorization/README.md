@@ -11,3 +11,5 @@ An actor can be a person or a service. A tenant is a customer organization with 
 - For staff invitations and administrative powers, see [AZ-003 · Control who can grant privileges](AZ-003.md).
 
 Follow the money flow into [TRF-001](../transfers-payments/TRF-001.md).
+
+For onboarding, search and payment receipts, check [which fields each response may disclose](AZ-004.md).

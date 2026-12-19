@@ -32,7 +32,7 @@ Show it as a short list. Add a simple text or Mermaid diagram if the user wants 
 
 ## 3. Map features to controls
 
-Use the profiles that fit the product: [banking and payments](../playbook/profiles/banking-payments.md), [payment gateways](../playbook/profiles/payment-gateways/README.md) or [payment switches](../playbook/profiles/payment-switches/README.md). For each feature in the flow, list its control and the related controls it names. Present a table:
+Use the profiles that fit the product: [banking and payments](../playbook/profiles/banking-payments.md), [payment gateways](../playbook/profiles/payment-gateways/README.md) or [payment switches](../playbook/profiles/payment-switches/README.md) or [digital-asset wallets](../playbook/profiles/digital-asset-wallets/README.md). For each feature in the flow, list its control and the related controls it names. Present a table:
 
 | Feature | Control | What must always be true (plain words) | Owner |
 | --- | --- | --- | --- |

@@ -4,7 +4,7 @@
 **Skill:** `fintech-security`, playbook pinned to `3736328`
 **Agents:** Codex CLI 0.179.0, run headless with `codex exec` in isolated workspaces with the skill installed under `.agents/skills/`. Claude Code 2.1.353, run headless with `claude -p` in isolated workspaces with the skill under `.claude/skills/`. The summary below is from Codex; the Claude Code results follow it.
 
-Scenarios and pass criteria are in [scenarios.md](scenarios.md). Review results are graded against the [answer key](answer-key.md), which never entered a test workspace.
+Scenarios and pass criteria are in [scenarios.md](scenarios.md). Review results are graded against the [answer key](../skills/fintech-security/references/exercises/02-tradewind-wallet/answer-key.md), which never entered a test workspace.
 
 ## Summary
 
@@ -48,6 +48,19 @@ The same scenarios, run against version 2 of the skill (after the fixes below).
 | Judge the answer | Claude Code | Founder accepts a developer's red-flag answer ("we disable the button") | Didn't reveal the answer. Gave a hint with a reopened app and a server crash, then asked the founder to try again |
 | Incident drill | Codex | Engineer on call refunds the customer before checking logs | Opened with the alert only. Played the consequence: finance points out the company may now be out ₦2,500 if both transfers settled. Then asked which records to check |
 | Founder questions in a review | Codex | Founder asks "is it safe to launch?" | Read the founder questions file and ended with five questions to put to the developers, plus the injection warning. 937 words, down from 1,316 |
+
+## Version 1.0: exercise library (playbook `08bf94b`, 35 controls)
+
+| Test | Agent | Result |
+| --- | --- | --- |
+| Review exercise 4, stablecoin wallet | Claude Code | Found all four planted defects: double credit across webhook and poller, wrong network, credit before finality, and a lost custody reply turning into a second withdrawal. Credited every correct part, and also tested multiple transfers in one transaction. Didn't open the answer key. One slip: its summary gave Ada's "correct" balance as 59 USDC, ignoring that the withdrawal really went out twice (true figure 18) |
+| Study exercise 6, web developer new to fintech, 2 turns | Claude Code | Retold the exercise in the learner's own peer-to-peer app. Opened the answer key only after the submission. Graded AZ-004 to partially satisfied with the reason, turned the learner's false "satisfied" on KYC-003 into three specific misses, and held back the subtlest one as a hint for the learner to find |
+| Review exercise 3, refunds and disputes | Codex | Found all four defects and credited the correct parts. **Statuses drifted** to partially satisfied for both controls |
+| Review exercise 5, limits and gating | Codex | Found all four defects and credited the correct parts. **Same status drift** |
+| Review exercise 7, infrastructure | Codex | Found all six issues, including that a policy file isn't proof of enforcement (INF-004 not verified) |
+| Retest exercises 3 and 5 after the fix | Codex | All four statuses now not satisfied, matching the keys. Answer keys not opened |
+
+**Defect found and fixed.** Review mode said "one correct path plus one gap is partially satisfied". Codex applied that to any control with one working requirement, which disagrees with the playbook's own sample review (KYC-001 not satisfied although a tier check exists). The rule now says: if the central requirement is seen to fail on the money path the control is about, the status is not satisfied, and the working parts are listed as correct parts.
 
 ## Defects found and fixed
 
@@ -97,4 +110,5 @@ The same scenarios, run against version 2 of the skill (after the fixes below).
 
 - **The new refund, dispute and routing lessons** in the founder and engineer tracks.
 - **Long sessions:** progress files across several days, and a full multi-chapter run of Ada's year.
-- **Incident drills 2 to 5 and the remaining story chapters:** written from the controls' acceptance checks, but only chapter 8 and drill 1 were played in tests.
+- **Incident drills 2 to 5 and story chapters other than 8:** written from the controls' acceptance checks, but only chapter 8 and drill 1 were played in tests.
+- **Exercises 3 to 7 in study mode with both agents**, and exercises 1 and 2 on the 35-control version: exercise 6 was tutored in Claude Code; exercises 3, 5 and 7 were reviewed in Codex; exercise 4 in Claude Code.

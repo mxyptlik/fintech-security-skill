@@ -1,6 +1,6 @@
-# Answer key for the Tradewind sample app
+# Answer key: Exercise 2, Tradewind wallet
 
-The [sample app](sample-app/) is a fictional wallet with deliberately planted defects. Keep this file out of any workspace given to an agent under test.
+Don't open this file until the review or the learner's submission is complete. The [Tradewind wallet](tradewind/) is fictional, with deliberately planted defects.
 
 ## Must find: planted defects
 

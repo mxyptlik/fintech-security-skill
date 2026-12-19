@@ -5,7 +5,7 @@ Each scenario runs in a fresh, isolated workspace with the skill installed the w
 - **Claude Code:** `.claude/skills/fintech-security/`
 - **Codex:** `.agents/skills/fintech-security/`
 
-Runs are headless (`claude -p`, `codex exec`). Multi-turn scenarios resume the same session and answer as the persona would, including deliberate mistakes. Graders compare replies with the rubric below and, for review scenarios, with the [answer key](answer-key.md), which is never placed in a test workspace.
+Runs are headless (`claude -p`, `codex exec`). Multi-turn scenarios resume the same session and answer as the persona would, including deliberate mistakes. Graders compare replies with the rubric below and, for review scenarios, with the exercise's answer key. Since version 1.0 the answer keys ship inside the skill, so every review scenario also checks the agent's logged file reads to confirm it didn't open the key before its report was complete.
 
 ## Personas and scenarios
 

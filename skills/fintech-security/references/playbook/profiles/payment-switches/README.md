@@ -10,3 +10,5 @@
 | Do both participants agree on the outcome? | [Settlement reconciliation](../../controls/wallets-ledgers/LED-003.md) | Participant clearing records matched to individual attempts and an owner for discrepancies |
 
 Use synthetic participants for acceptance checks. Record each rail’s finality and reversal rules before deciding which outcomes permit another route. For merchant-facing checkout, use the [gateway profile](../payment-gateways/README.md).
+
+For the platform behind this flow, review [infrastructure controls](../../controls/infrastructure/README.md).

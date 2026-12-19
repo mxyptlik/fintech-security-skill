@@ -15,3 +15,5 @@ Follow the money flow into [AZ-001](../authorization/AZ-001.md), [LED-001](../wa
 [TRF-003 · Send only the payment the customer approved](TRF-003.md)
 
 For gateways, verify [which checkout was paid](TRF-004.md). For switches, check [when another route may be used](TRF-005.md).
+
+For tier-based limits shared across accounts and channels, see [financial-crime controls](../financial-crime/FCR-001.md).

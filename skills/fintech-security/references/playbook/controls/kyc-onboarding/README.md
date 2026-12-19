@@ -11,3 +11,5 @@ Start with [KYC-001 · Use the verified customer tier when enabling payouts](KYC
 Follow the money flow into [WH-001](../webhooks-integrations/WH-001.md), [AZ-001](../authorization/AZ-001.md).
 
 [KYC-002 · Resolve identity conflicts before raising a customer’s limits](KYC-002.md)
+
+Before calling a registry, check [who may request the lookup and how often](KYC-003.md). Before opening an account or enabling transfers, check [which verification decision the market requires](KYC-004.md).

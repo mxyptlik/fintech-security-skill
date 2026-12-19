@@ -1,0 +1,9 @@
+{
+  "gateway": "edge-gateway",
+  "routes": [
+    {"path": "/balance", "service": "statement-service", "public": true, "auth": "customer"},
+    {"path": "/payouts", "service": "payout-service", "public": true, "auth": "customer"},
+    {"path": "/internal/settle", "service": "settlement-service", "public": true, "auth": "none"}
+  ],
+  "forward_headers": ["X-Customer-Id", "X-Role"]
+}

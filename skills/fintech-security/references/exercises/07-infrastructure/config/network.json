@@ -1,0 +1,12 @@
+{
+  "note": "Policy file only. Which component enforces it is not recorded here.",
+  "ingress": [
+    {"to": "ledger-db:5432", "from": "ledger-service"},
+    {"to": "ledger-db:5432", "from": "10.20.0.0/16", "comment": "office network, for debugging"},
+    {"to": "payout-service:443", "from": "edge-gateway"}
+  ],
+  "egress": [
+    {"from": "settlement-service", "to": ["provider.example:443", "ledger-service:443"]},
+    {"from": "payout-worker", "to": ["0.0.0.0/0"]}
+  ]
+}

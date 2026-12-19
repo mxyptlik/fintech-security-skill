@@ -1,0 +1,9 @@
+{
+  "bindings": [
+    {"identity": "release-pipeline", "can": ["update"], "on": "deployments/settlement"},
+    {"identity": "reporting-sa", "can": ["get", "update"], "on": "deployments/settlement"},
+    {"identity": "reporting-sa", "can": ["get"], "on": "secrets/*"},
+    {"identity": "oncall-emergency", "can": ["update"], "on": "deployments/settlement",
+     "expires": "4h", "requires": "named approver", "audit": true}
+  ]
+}

@@ -46,6 +46,14 @@ A small set of test doubles opens most windows. Suggest building these first.
 | Premature reroute | Bank A accepts, reply lost | Restart and operator retry | Zero dispatches to Bank B | [TRF-005](playbook/controls/transfers-payments/TRF-005.md) |
 | Stale quote | A US$10 quote | Accept after expiry, or with a changed fee | No debit, no payout | [FX-001](playbook/controls/currency-conversion/FX-001.md) |
 | Double deposit | A ₦5,000 deposit | Process the callback and the report at the same time | One credit to the intended wallet | [DEP-001](playbook/controls/deposits-withdrawals/DEP-001.md) |
+| Oversharing | A synthetic provider record with an extra field | Call the beneficiary search and receipt endpoints | Only the configured confirmation fields. The new field appears nowhere | [AZ-004](playbook/controls/authorization/AZ-004.md) |
+| Fishing lookups | Reviewer with one assigned case | Look up the case's applicant, then an unrelated identifier, then a known and an unknown one | One provider call. Denials identical for known and unknown | [KYC-003](playbook/controls/kyc-onboarding/KYC-003.md) |
+| Timeout opens the door | Applicant in a market requiring prior verification | The verification provider times out; try the app, the API and a staff tool | No account, balance or payout job on any path | [KYC-004](playbook/controls/kyc-onboarding/KYC-004.md) |
+| Two-channel limit | 20 units of shared allowance | 15 from the app and 15 from the API at once; restart during a policy hold | At most one dispatch. Zero submissions while held | [FCR-001](playbook/controls/financial-crime/FCR-001.md) |
+| Wrong chain, same ticker | A USDC deposit address on one network | Send events for USDC on another network, a failed transfer, a reorganized one, and one replayed through two ingestion paths | Only the final matching transfer credits, once | [DAW-001](playbook/controls/digital-asset-wallets/DAW-001.md) |
+| Silent custody | A 40 USDC withdrawal; custody partner accepts then goes silent | Restart and customer retry; then a late success, replayed | One instruction, one hold, one delivery, fee posted separately | [DAW-002](playbook/controls/digital-asset-wallets/DAW-002.md) |
+| Header spoofing | A service behind the API gateway | Send a request with a caller-set admin role header, and one without actor context | No privileged access. No payment job | [INF-001](playbook/controls/infrastructure/INF-001.md) |
+| Blast radius | Reporting workload identity and network policy | Try to update the settlement deployment and reach the ledger database | Both denied, by a component you can show enforces it | [INF-003](playbook/controls/infrastructure/INF-003.md), [INF-004](playbook/controls/infrastructure/INF-004.md) |
 
 ## What developers most often miss
 
